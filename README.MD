@@ -1,7 +1,5 @@
-> [!CAUTION]
-> **This project is no longer maintained and should not be used.**
->
-> This repository has been archived. `trpc-panel` will not receive bug fixes, security patches, or updates, and issues and pull requests are no longer accepted.
+> [!NOTE]
+> This project is no longer receiving active updates.
 
 # tRPC.panel()
 
